@@ -1,0 +1,69 @@
+# FLEX MCP
+
+Lets Claude, Codex, Cursor, VS Code and other AI apps work in Roblox Studio: read and edit scripts, build, playtest, take pictures and more. 54 tools in one small Windows program.
+
+![The panel in Studio: Home, Check my setup, Keys and Activity](docs/panel.png)
+
+## Install
+
+1. Download **`FLEX-MCP-Setup.exe`** from the [newest release](https://github.com/syedayeshulhassanbukhari/FLEX-MCP/releases/latest) and double-click it. It is not signed, so Windows may ask: More info > Run anyway.
+2. Press Enter to add FLEX to all AI apps on your PC, or type the numbers of the ones you want.
+3. Restart Studio and those apps. In Studio, open Plugins > **FLEX MCP**: it says **Connected**.
+
+It sets up Claude Code and Desktop, Codex, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Copilot CLI, OpenCode, Zed, Cline, Roo Code, Kiro, LM Studio and more, and backs up each settings file first. [All apps and options](docs/installation.md)
+
+Then just ask, for example:
+
+- "Find every script that changes the player's coins and explain how they work together."
+- "Add a sprint button, start a playtest and check that it works."
+- "Take a picture of the shop from the front and fix what looks wrong."
+
+## What makes it easy
+
+- **One undo for each change.** Ctrl+Z takes back everything the AI did in one step, script text included.
+- **Broken code is not saved.** An edit that would stop a working script from compiling is refused and marked; the other scripts of the same edit are saved.
+- **Several scripts in one call**, for reading and for editing.
+- **Pictures from any side** of an object, and video of the view.
+- **Playtests** with one or more players, with mouse, keyboard, logs and live code.
+- **Keys stay on your PC.** You paste them in the panel, and the AI never sees them.
+- **Check my setup** finds mistakes in settings, keys, plugin and apps, and says how to fix them.
+- **Models from Blender** with one request.
+
+## Compared with the original
+
+FLEX is a rewrite in Rust of [robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp) 3.7.0 and answers the same calls in the same way. Measured in December 2026 on one PC, with FLEX 1.0:
+
+| | FLEX | Original |
+| --- | --- | --- |
+| Start of the server | 14 ms | 529 ms |
+| Memory while idle | 3 MB | 84 MB |
+| Calls for one task: find, read and edit 5 scripts, picture, undo | 5 | 14 |
+| Time for that task | 1.34 s | 1.24 s |
+| Scripts that one undo restores after it | 5 of 5 | 0 of 5 |
+
+Studio itself takes most of the time, so work in Studio is not faster. The gain is in fewer calls, undo and safety.
+
+## Documentation
+
+| Page | |
+| --- | --- |
+| [Installation](docs/installation.md) | every app, options, update, removal, npm, source |
+| [Settings and keys](docs/settings.md) | keys, Open Cloud permissions, Check my setup, your own services |
+| [Features](docs/features.md) | undo, script edits, pictures, saving, Blender |
+| [Tools](docs/tools.md) | all 54 tools |
+| [Troubleshooting](docs/troubleshooting.md) | when something does not work |
+| [Development](docs/development.md) | how it works, build, test, publish |
+| [Changes](CHANGELOG.md) | what is new in each version |
+
+## Good to know
+
+- The AI can change everything in the open place. Save before big changes, and give an Open Cloud key only the permissions you need.
+- Windows only.
+- FLEX is not made or endorsed by Roblox or by the makers of the AI apps.
+
+## Credits and licences
+
+MIT, see [LICENSE](LICENSE). FLEX builds on [Chrrxs/robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp) (MIT): `assets/MCPPlugin.rbxmx` is its Studio plugin, and the tool list, the guide and the protocol come from there.
+
+- `assets/libmp.wasm` is Roblox's [LibMP](https://github.com/Roblox/libmp), see `assets/libmp-LICENSES.txt`.
+- `assets/ponytail.md` is the [ponytail](https://github.com/DietrichGebert/ponytail) skill by DietrichGebert, MIT, see `assets/ponytail-LICENSE.txt`.

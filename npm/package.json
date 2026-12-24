@@ -1,0 +1,13 @@
+{
+  "name": "flex-roblox-mcp",
+  "version": "1.3.0",
+  "description": "FLEX MCP: connects AI apps such as Claude, Codex and Cursor to Roblox Studio",
+  "keywords": ["mcp", "mcp-server", "roblox", "roblox-studio"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/syedayeshulhassanbukhari/FLEX-MCP.git" },
+  "homepage": "https://github.com/syedayeshulhassanbukhari/FLEX-MCP#readme",
+  "bin": { "flex-roblox-mcp": "start.js" },
+  "files": ["start.js", "robloxstudio-mcp.exe", "LICENSES.txt"],
+  "os": ["win32"],
+  "cpu": ["x64"]
+}

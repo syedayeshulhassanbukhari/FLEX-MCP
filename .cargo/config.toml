@@ -1,0 +1,3 @@
+# The self-contained GNU toolchain ships a gcc without its LTO plugin; Rust's own linker needs no extra install.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-Clinker=rust-lld", "-Clinker-flavor=ld.lld"]

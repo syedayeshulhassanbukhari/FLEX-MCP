@@ -1,0 +1,25 @@
+# Tests that need neither Studio nor the npm package of the original.
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: windows-${{ hashFiles('Cargo.lock') }}
+      - run: rustup update stable --no-self-update
+      - run: cargo test --locked
+      - run: cargo build --bins --examples --locked
+      - run: node tests/setup.mjs target/debug/robloxstudio-mcp.exe
+      - run: node tests/settings.mjs target/debug/robloxstudio-mcp.exe
+      - run: node tests/flex.mjs target/debug/robloxstudio-mcp.exe

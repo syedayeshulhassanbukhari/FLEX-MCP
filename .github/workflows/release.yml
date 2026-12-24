@@ -1,0 +1,26 @@
+# Adds the ready-made downloads to a release when it is published.
+name: Release
+on:
+  release:
+    types: [published]
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      RUSTFLAGS: -C target-feature=+crt-static # runs without Microsoft's C++ runtime
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable --no-self-update
+      - run: cargo build --release --bins --locked
+      - run: node tests/setup.mjs target/release/robloxstudio-mcp.exe
+      - shell: pwsh
+        run: |
+          Copy-Item target/release/robloxstudio-mcp.exe FLEX-MCP-Setup.exe
+          Copy-Item target/release/robloxstudio-mcp.exe npm
+          Get-Content LICENSE, assets/libmp-LICENSES.txt, assets/ponytail-LICENSE.txt | Set-Content npm/LICENSES.txt
+          npm pack ./npm
+          gh release upload $env:TAG FLEX-MCP-Setup.exe (Get-Item flex-roblox-mcp-*.tgz).Name
