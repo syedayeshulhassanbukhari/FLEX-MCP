@@ -73,6 +73,6 @@ Set the version in `Cargo.toml`, `npm/package.json` and `server.json` (twice), a
 
 On GitHub: Releases > Draft a new release > choose a new tag, such as `v1.3.0` > Publish. `.github/workflows/release.yml` then builds the program and adds `FLEX-MCP-Setup.exe` and the npm package `flex-roblox-mcp-<version>.tgz` to that release.
 
-On npm: download the `.tgz` from the release, and run `npm login` and `npm publish flex-roblox-mcp-<version>.tgz`. A version can be published only once. 1.3.0 has no `mcpName`, which the MCP registry needs, so start with a later one.
+On npm: download the `.tgz` from the release, and run `npm login` and `npm publish flex-roblox-mcp-<version>.tgz`. A version can be published only once. npm asks for a second login step, so run it in a normal terminal window.
 
 In the [official MCP registry](https://modelcontextprotocol.io/registry/quickstart), after npm: run `mcp-publisher login github` and `mcp-publisher publish` in this folder. It reads `server.json`, whose name must be the `mcpName` in `npm/package.json`.

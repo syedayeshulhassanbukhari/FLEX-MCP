@@ -42,7 +42,7 @@ To update, run the newest setup. `--remove` takes FLEX out of the apps and delet
 
 ## With npm
 
-Only after the package has been published on npm; until then, use the setup above. Needs Node.js. `npx -y flex-roblox-mcp --setup` runs the same setup, or add FLEX to one app:
+Needs [Node.js](https://nodejs.org/). `npx -y flex-roblox-mcp --setup` runs the same setup, or add FLEX to one app:
 
 ```
 claude mcp add robloxstudio -s user -- npx -y flex-roblox-mcp@latest --auto-install-plugin

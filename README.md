@@ -10,6 +10,8 @@ FLEX MCP is a free, open-source MCP server for Windows that connects AI apps to 
 2. Press Enter to add FLEX to all AI apps on your PC, or type the numbers of the ones you want.
 3. Restart Studio and those apps. In Studio, open Plugins > **FLEX MCP**: it says **Connected**.
 
+With Node.js you can also run `npx -y flex-roblox-mcp --setup` instead of steps 1 and 2.
+
 It sets up Claude Code and Desktop, Codex, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Copilot CLI, OpenCode, Zed, Cline, Roo Code, Kiro, LM Studio and more, and backs up each settings file first. [All apps and options](docs/installation.md)
 
 Then just ask, for example:
