@@ -56,6 +56,12 @@ The setup supports 22. It is tested with Claude Code; for the other apps it writ
 **Does it cost anything?**
 No. FLEX is free under the MIT licence. Your AI app may need its own plan.
 
+## Look at the tools online
+
+[![FLEX MCP on Glama](https://glama.ai/mcp/servers/syedayeshulhassanbukhari/FLEX-MCP/badges/score.svg)](https://glama.ai/mcp/servers/syedayeshulhassanbukhari/FLEX-MCP)
+
+FLEX is listed [on Glama](https://glama.ai/mcp/servers/syedayeshulhassanbukhari/FLEX-MCP), a directory of MCP servers that checks their tools and gives them a score. FLEX is also in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=flex-roblox-mcp) and [on npm](https://www.npmjs.com/package/flex-roblox-mcp). To work in your own place, install it on your PC.
+
 ## Documentation
 
 | Page | |
