@@ -69,8 +69,10 @@ Tests can run at the same time with different `PARITY_PORT` values. `tests/captu
 
 ## Publish a version
 
-Set the version in `Cargo.toml` and `npm/package.json`, and describe it in `CHANGELOG.md`. The panel shows it too. `VERSION` in `src/main.rs` is another number: the version of the plugin in `assets/`, which the plugin and server compare before they connect.
+Set the version in `Cargo.toml`, `npm/package.json` and `server.json` (twice), and describe it in `CHANGELOG.md`. The panel shows it too. `VERSION` in `src/main.rs` is another number: the version of the plugin in `assets/`, which the plugin and server compare before they connect.
 
 On GitHub: Releases > Draft a new release > choose a new tag, such as `v1.3.0` > Publish. `.github/workflows/release.yml` then builds the program and adds `FLEX-MCP-Setup.exe` and the npm package `flex-roblox-mcp-<version>.tgz` to that release.
 
-On npm: download the `.tgz` from the release, and run `npm login` and `npm publish flex-roblox-mcp-<version>.tgz`.
+On npm: download the `.tgz` from the release, and run `npm login` and `npm publish flex-roblox-mcp-<version>.tgz`. A version can be published only once. 1.3.0 has no `mcpName`, which the MCP registry needs, so start with a later one.
+
+In the [official MCP registry](https://modelcontextprotocol.io/registry/quickstart), after npm: run `mcp-publisher login github` and `mcp-publisher publish` in this folder. It reads `server.json`, whose name must be the `mcpName` in `npm/package.json`.

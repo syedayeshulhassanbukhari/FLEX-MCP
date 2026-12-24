@@ -1,6 +1,6 @@
-# FLEX MCP
+# FLEX MCP: Roblox Studio MCP server for Claude, Cursor, Codex and more
 
-Lets Claude, Codex, Cursor, VS Code and other AI apps work in Roblox Studio: read and edit scripts, build, playtest, take pictures and more. 54 tools in one small Windows program.
+FLEX MCP is a free, open-source MCP server for Windows that connects AI apps to Roblox Studio. Claude, Codex, Cursor, VS Code and others can then read and edit scripts, build, playtest, take pictures and more, with 54 tools.
 
 ![The panel in Studio: Home, Check my setup, Keys and Activity](docs/panel.png)
 
@@ -43,6 +43,17 @@ FLEX is a rewrite in Rust of [robloxstudio-mcp](https://github.com/Chrrxs/roblox
 
 Studio itself takes most of the time, so work in Studio is not faster. The gain is in fewer calls, undo and safety.
 
+## Questions
+
+**How is it different from the MCP server built into Roblox Studio?**
+[Roblox's own server](https://create.roblox.com/docs/studio/mcp) comes with Studio, also works on Mac, and can create meshes, materials and avatars from text. FLEX is a separate program for Windows. It adds things that Roblox's tool list did not name in December 2026: edits to several scripts in one call, playtests with several players, breakpoints, profilers, models from Blender and a panel that checks your setup. If you only need the basics, start with Roblox's own.
+
+**Which AI apps work with it?**
+The setup supports 22. It is tested with Claude Code; for the other apps it writes the settings, but not each one has been tried yet. [Tell us](https://github.com/syedayeshulhassanbukhari/FLEX-MCP/issues) how yours works.
+
+**Does it cost anything?**
+No. FLEX is free under the MIT licence. Your AI app may need its own plan.
+
 ## Documentation
 
 | Page | |
@@ -59,6 +70,7 @@ Studio itself takes most of the time, so work in Studio is not faster. The gain 
 
 - The AI can change everything in the open place. Save before big changes, and give an Open Cloud key only the permissions you need.
 - Windows only.
+- Made by [Ayesh Ul Hassan](https://syedayeshulhassanbukhari.github.io/sudo-ayesh/project/flex-mcp/).
 - FLEX is not made or endorsed by Roblox or by the makers of the AI apps.
 
 ## Credits and licences
