@@ -23,3 +23,9 @@ jobs:
       - run: node tests/setup.mjs target/debug/robloxstudio-mcp.exe
       - run: node tests/settings.mjs target/debug/robloxstudio-mcp.exe
       - run: node tests/flex.mjs target/debug/robloxstudio-mcp.exe
+  container: # what MCP directories build to check the tools
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t flex .
+      - run: node tests/tools.mjs docker run -i --rm flex
