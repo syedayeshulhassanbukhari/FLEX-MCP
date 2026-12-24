@@ -1,6 +1,6 @@
 {
   "name": "flex-roblox-mcp",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "mcpName": "io.github.syedayeshulhassanbukhari/flex-roblox-mcp",
   "description": "Roblox Studio MCP server for Claude, Codex, Cursor, VS Code and other AI apps on Windows",
   "keywords": ["mcp", "mcp-server", "model-context-protocol", "roblox", "roblox-studio", "luau", "claude", "cursor", "codex", "ai"],

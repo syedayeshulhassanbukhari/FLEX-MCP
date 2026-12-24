@@ -1,5 +1,9 @@
 # Changes
 
+## 1.3.1
+
+- First version on npm: `npx -y flex-roblox-mcp --setup`. The program itself is the same as 1.3.0.
+
 ## 1.3.0
 
 - One setup for 22 AI apps: double-click `FLEX-MCP-Setup.exe`, or use `--setup`, `--list` and `--remove`.
