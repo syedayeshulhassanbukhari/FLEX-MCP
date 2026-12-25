@@ -2,6 +2,10 @@
 
 FLEX MCP is a free, open-source MCP server for Windows that connects AI apps to Roblox Studio. Claude, Codex, Cursor, VS Code and others can then read and edit scripts, build, playtest, take pictures and more, with 54 tools.
 
+[![Watch the one-minute video: AI builds, tests and fixes a small game in Roblox Studio](docs/video.jpg)](https://youtu.be/4YKqx5QJchA)
+
+*Click the picture to watch the one-minute video. It was recorded in Studio with prepared requests, and waiting times are cut.*
+
 ![The panel in Studio: Home, Check my setup, Keys and Activity](docs/panel.png)
 
 ## Install
