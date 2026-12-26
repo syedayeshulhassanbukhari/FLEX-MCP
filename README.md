@@ -1,6 +1,6 @@
-# FLEX MCP: Roblox Studio MCP server for Claude, Cursor, Codex and more
+# FLEX Roblox MCP: Roblox Studio MCP server for Claude, Cursor, Codex and more
 
-FLEX MCP is a free, open-source MCP server for Windows that connects AI apps to Roblox Studio. Claude, Codex, Cursor, VS Code and others can then read and edit scripts, build, playtest, take pictures and more, with 54 tools.
+FLEX Roblox MCP (FLEX MCP for short) is a free, open-source MCP server for Windows that connects AI apps to Roblox Studio. Claude, Codex, Cursor, VS Code and others can then read and edit scripts, build, playtest, take pictures and more, with 54 tools.
 
 [![Watch the one-minute video: AI builds, tests and fixes a small game in Roblox Studio](docs/video.jpg)](https://youtu.be/4YKqx5QJchA)
 

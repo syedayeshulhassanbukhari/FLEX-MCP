@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.syedayeshulhassanbukhari/flex-roblox-mcp",
-  "title": "FLEX MCP for Roblox Studio",
+  "title": "FLEX Roblox MCP",
   "description": "Edit scripts, build, playtest and take pictures in Roblox Studio on Windows. 54 tools.",
   "websiteUrl": "https://syedayeshulhassanbukhari.github.io/sudo-ayesh/project/flex-mcp/",
   "repository": {

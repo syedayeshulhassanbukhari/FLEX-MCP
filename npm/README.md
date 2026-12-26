@@ -1,6 +1,6 @@
-# FLEX MCP
+# FLEX Roblox MCP: Roblox Studio MCP server
 
-Connects AI apps such as Claude, Codex, Cursor and VS Code to Roblox Studio. Windows 10 or 11.
+FLEX Roblox MCP (FLEX MCP for short) connects AI apps such as Claude, Codex, Cursor and VS Code to Roblox Studio. Windows 10 or 11.
 
 ```
 npx -y flex-roblox-mcp --setup
